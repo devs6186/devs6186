@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Devyansh Somvanshi👋
 
-<!--
-**devs6186/devs6186** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student at SRM UNIVERSITY, KTR 
+💡 Interested in Open Source, Distributed Systems, and AI  
+🌐 Currently woring at Sycomp and building AI Agents in Microsoft Copilot Studio
+🚀 GSoC 2026 Aspirant  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technical Skills
+
+**Languages:** Python, C, Java, SQL, JavaScript  
+
+**AI / ML:** OpenCV, KNN, LDA (C Implementation), RAG Architecture, FAISS (Flat + HNSW), HuggingFace Embeddings, Mistral 7B Integration, LangChain, TextBlob  
+
+**Backend & Web:** Flask, FastAPI, REST APIs, Next.js  
+
+**Databases:** MySQL, PostgreSQL, FAISS, Pinecone  
+
+**DevOps & Tools:** Docker, Jenkins, Tekton, Git, CI/CD  
+
+**Core Areas:** Information Retrieval, Semantic Search, Prompt Engineering, System Design, Conversational AI
+
+---
+
+
+## 📫 Contact
+- LinkedIn: <[your link](https://www.linkedin.com/in/devyansh-somvanshi-b1baa2279/)>
+- Email: <devyanshsomvanshi@gmail.com>
